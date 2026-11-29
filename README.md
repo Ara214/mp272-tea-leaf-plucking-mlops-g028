@@ -316,11 +316,19 @@ Open the API documentation:
 
 `http://127.0.0.1:8000/docs`
 
-## 15. Team Contributions
+## 15. Project Documentation
+
+The official project documents are available below:
+
+- [Student Handbook](docs/STUDENT_HANDBOOK.md)
+- [Group Details](docs/GROUP.md)
+- [Project Problem Statement](docs/PROBLEM.md)
+
+## 16. Team Contributions
 
 This project was developed collaboratively. The work covered data preprocessing, model development, experiment tracking, model evaluation, drift monitoring, API development, automated testing, containerization, and deployment.
 
-## 16. Future Enhancements
+## 17. Future Enhancements
 
 - Improve prediction performance through further experimentation.
 - Introduce more comprehensive data-quality validation.
@@ -328,7 +336,7 @@ This project was developed collaboratively. The work covered data preprocessing,
 - Improve drift monitoring and automated retraining workflows.
 - Enhance deployment monitoring and scalability.
 
-## Conclusion
+## 18.Conclusion
 
 The MP272 Tea Leaf Plucking Prediction project demonstrates an end-to-end MLOps workflow, integrating machine learning development with experiment tracking, monitoring, API deployment, automated testing, Docker, and Kubernetes.
 
